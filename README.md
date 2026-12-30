@@ -7,6 +7,9 @@ I built this as an introduction to hardware design, PCB layouts, and C++ program
 - An OLED screen for animations and status displays
 - USB-C power
 
+[Onshape link](https://cad.onshape.com/documents/f671aebabde68d0f720ed566/w/4d6a266c18a152cd78167aec/e/348b1919d5133a603e185f73?renderMode=0&uiState=6b3565485474619ebbe4e2a2)
+
+
 <img width="1374" height="1122" alt="Screenshot 2026-11-25 at 11 58 49 PM" src="https://github.com/user-attachments/assets/f2f5cc0d-83bd-4a07-8338-5ede04aaa918" />
 ^^^ What this looks like in Kicad!
 
